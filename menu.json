@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "name": "Sandwich",
+      "description": "Toasty and satisfying",
+      "price": 79,
+      "image": ""
+    },
+    {
+      "name": "Cheese Sandwich",
+      "description": "Extra cheesy goodness",
+      "price": 99,
+      "image": ""
+    },
+    {
+      "name": "Burger",
+      "description": "A cafe classic",
+      "price": 49,
+      "image": "assets/burger.jpg"
+    },
+    {
+      "name": "Cheese Burger",
+      "description": "With a cheesy twist",
+      "price": 69,
+      "image": "assets/burger.jpg"
+    },
+    {
+      "name": "Bread Pizza",
+      "description": "Loaded with toppings",
+      "price": 99,
+      "image": "assets/pizza.jpg"
+    },
+    {
+      "name": "French Fries",
+      "description": "Crispy snack time",
+      "price": 59,
+      "image": ""
+    },
+    {
+      "name": "Maggi",
+      "description": "Classic comfort bowl",
+      "price": 49,
+      "image": ""
+    },
+    {
+      "name": "Veg Maggi",
+      "description": "With veggie goodness",
+      "price": 59,
+      "image": ""
+    },
+    {
+      "name": "Aloo Paratha",
+      "description": "Served hot",
+      "price": 49,
+      "image": ""
+    },
+    {
+      "name": "Aloo Pyaz Paratha",
+      "description": "Hearty and flavourful",
+      "price": 59,
+      "image": ""
+    },
+    {
+      "name": "Sattu Paratha",
+      "description": "A desi favourite",
+      "price": 59,
+      "image": ""
+    },
+    {
+      "name": "Chai",
+      "description": "Everyday refreshment",
+      "price": 15,
+      "image": ""
+    },
+    {
+      "name": "Kulhad Chai",
+      "description": "Chai with a desi touch",
+      "price": 20,
+      "image": ""
+    },
+    {
+      "name": "Idli (2 pcs / 3 pcs)",
+      "description": "Soft and comforting",
+      "price": "39 / 49",
+      "image": ""
+    },
+    {
+      "name": "Veg Roll",
+      "description": "Freshly wrapped",
+      "price": 79,
+      "image": ""
+    },
+    {
+      "name": "Paneer Roll",
+      "description": "Paneer-filled goodness",
+      "price": 99,
+      "image": ""
+    }
+  ]
+}

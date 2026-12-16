@@ -1,0 +1,30 @@
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME
+  branch: main
+  base_url: YOUR_OAUTH_PROVIDER_URL
+  auth_endpoint: auth
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+site_url: /
+
+collections:
+  - name: "menu"
+    label: "Cafe Menu"
+    files:
+      - name: "menu_items"
+        label: "Menu Items & Prices"
+        file: "content/menu.json"
+        format: "json"
+        fields:
+          - label: "Menu Items"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.name}} — ₹{{fields.price}}"
+            fields:
+              - { label: "Item Name", name: "name", widget: "string" }
+              - { label: "Description", name: "description", widget: "string", required: false }
+              - { label: "Price (₹)", name: "price", widget: "string" }
+              - { label: "Food Photo", name: "image", widget: "image", required: false }
